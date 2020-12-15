@@ -70,4 +70,4 @@ ebi
 
 ### 其他命令
 
-通[bit 官方](https://docs.bit.dev/docs/add-and-isolate-components)，只是把 `bit` 替换成 `eb`
+同[bit 官方](https://docs.bit.dev/docs/add-and-isolate-components)，只是把 `bit` 替换成 `eb`
